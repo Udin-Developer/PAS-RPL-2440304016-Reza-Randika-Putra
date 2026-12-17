@@ -1,0 +1,6 @@
+{
+  "name": "StokKu UMKM",
+  "description": "Sistem Manajemen Pesanan dan Stok Usaha Mikro, Kecil, dan Menengah (UMKM)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
